@@ -3,6 +3,11 @@
 
 Writes one line to /output/entry.txt. No network, no input files,
 no dependencies: fully deterministic and reproducible.
+
+The joke lands because it is the phone's own voice: low battery,
+so it has to talk fast, and the punchline is the owner's habit --
+thousands of lunch photos, zero photos of the charger that keeps
+the phone alive. Short enough to repeat, specific enough to sting.
 """
 
 import os
